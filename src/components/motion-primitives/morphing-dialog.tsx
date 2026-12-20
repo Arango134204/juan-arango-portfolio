@@ -189,11 +189,15 @@ function MorphingDialogContent({
         setLastFocusableElement(
           focusableElements[focusableElements.length - 1] as HTMLElement
         );
-        (focusableElements[0] as HTMLElement).focus();
+        // Keep the dialog at the top: focusing the first control must not
+        // scroll tall case-study content past the title and screenshot.
+        containerRef.current.scrollTop = 0;
+        (focusableElements[0] as HTMLElement).focus({ preventScroll: true });
+        containerRef.current.scrollTop = 0;
       }
     } else {
       document.body.classList.remove('overflow-hidden');
-      triggerRef.current?.focus();
+      triggerRef.current?.focus({ preventScroll: true });
     }
   }, [isOpen, triggerRef]);
 

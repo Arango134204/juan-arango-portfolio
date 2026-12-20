@@ -50,6 +50,9 @@ Welcome to the repository of my professional portfolio. It is built with **Next.
  
 ## 🏗 Featured Projects
  
+- **Lentes Económicos:** Optical storefront with WhatsApp checkout, Kommo CRM, and a customer-service chatbot.
+- **Frankenbridge:** WordPress performance work and Spanish technical SEO for Latin America, including hreflang, canonicals, and JSON-LD.
+- **Elyon Emeralds:** Editorial site and digital catalog for Colombian emerald jewelry.
 - **CLUSTERAG:** Internal SaaS workflow platform for media production audit (Podcast & Production modules) engineered for Cluster Media.
 - **Lead-Forge:** Client prospecting & automation platform featuring Vercel CI/CD webhooks, GoHighLevel outreach, and DNS security hardening.
 - **Valux.hn:** High-performance, conversion-oriented web platform built within the Cluster Media client ecosystem.

@@ -26,6 +26,202 @@ export type Project = {
 export const projects: Project[] = [
   // —— Recent client websites (Cluster / freelance delivery) ——
   {
+    id: "lentes-economicos",
+    title: "Lentes Económicos",
+    image: "/projects/lentes-economicos.jpg",
+    description: {
+      es: "Tienda virtual y landing para óptica en Colombia: catálogo de monturas y lentes con pedido por WhatsApp, más CRM Kommo y chatbot de atención al cliente.",
+      en: "Optical storefront and landing page for Colombia — frames and lenses catalog with WhatsApp checkout, plus Kommo CRM and a customer-service chatbot.",
+    },
+    tags: ["E-commerce", "WhatsApp", "Kommo CRM", "Chatbot"],
+    link: "https://lentes-economicos.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "La óptica necesitaba un catálogo claro de monturas y lentes, con un cierre de venta rápido por WhatsApp y seguimiento comercial ordenado.",
+        en: "The optical shop needed a clear frames-and-lenses catalog, a fast WhatsApp checkout, and organized commercial follow-up.",
+      },
+      build: {
+        es: "Landing y tienda orientada a conversión, con catálogo, carrito y cierre por WhatsApp. Se implementó CRM Kommo y un chatbot para atención al cliente.",
+        en: "Conversion-focused landing and storefront with catalog, cart, and WhatsApp checkout, plus Kommo CRM and a customer-service chatbot.",
+      },
+      role: {
+        es: "Diseño, desarrollo e implementación de CRM y chatbot.",
+        en: "Design, development, and CRM plus chatbot implementation.",
+      },
+    },
+  },
+  {
+    id: "frankenbridge",
+    title: "Frankenbridge",
+    image: "/projects/frankenbridge.jpg",
+    description: {
+      es: "Optimización WordPress y SEO técnico en español para Latinoamérica: 55 páginas de destinos europeos, hreflang recíproco, canonical, JSON-LD e integración con Bókun.",
+      en: "WordPress optimization and Spanish technical SEO for Latin America — 55 European destination pages, reciprocal hreflang, canonicals, JSON-LD, and Bókun.",
+    },
+    tags: ["WordPress", "Technical SEO", "hreflang", "JSON-LD"],
+    link: "https://frankenbridge.com",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "El sitio WordPress necesitaba mejor rendimiento y una base técnica sólida para posicionar tours en español en Latinoamérica.",
+        en: "The WordPress site needed stronger performance and a solid technical base to rank Spanish-language tours across Latin America.",
+      },
+      build: {
+        es: "Corrección técnica y de rendimiento en WordPress, 55 páginas de destinos europeos, arquitectura hreflang recíproca, etiquetas canonical, datos estructurados JSON-LD e integración con Bókun.",
+        en: "WordPress technical and performance fixes, 55 European destination pages, reciprocal hreflang, canonical tags, JSON-LD structured data, and Bókun booking.",
+      },
+      role: {
+        es: "Optimización WordPress y SEO técnico internacional.",
+        en: "WordPress optimization and international technical SEO.",
+      },
+    },
+  },
+  {
+    id: "elyon-emeralds",
+    title: "Elyon Emeralds",
+    image: "/projects/elyon-emeralds.jpg",
+    description: {
+      es: "Sitio editorial y catálogo digital de joyería de esmeraldas colombianas, pensado para clientes nacionales e internacionales.",
+      en: "Editorial site and digital catalog for Colombian emerald jewelry, aimed at local and international clients.",
+    },
+    tags: ["Luxury", "Catalog", "Editorial", "WhatsApp"],
+    link: "https://elyon-emeralds.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "La marca de joyería necesitaba una presencia digital de alta gama que presentara el origen y las piezas sin un tono comercial agresivo.",
+        en: "The jewelry brand needed a high-end digital presence that presented origin and pieces without an aggressive sales tone.",
+      },
+      build: {
+        es: "Sitio editorial con catálogo de piezas, relato de origen de la esmeralda colombiana y consulta directa por WhatsApp.",
+        en: "Editorial site with a piece catalog, Colombian emerald origin story, and direct WhatsApp consultation.",
+      },
+      role: {
+        es: "Dirección visual, diseño y desarrollo del sitio.",
+        en: "Visual direction, design, and site development.",
+      },
+    },
+  },
+  {
+    id: "agualinda-genetica",
+    title: "Agualinda Genética",
+    image: "/projects/agualinda-genetica.jpg",
+    description: {
+      es: "Sitio corporativo y catálogo digital para genética ganadera: servicios reproductivos, ejemplares y contacto directo por WhatsApp.",
+      en: "Corporate site and digital catalog for cattle genetics — reproductive services, animals, and direct WhatsApp contact.",
+    },
+    tags: ["Agroindustria", "Catalog", "WhatsApp", "Corporate"],
+    link: "https://agualinda-genetica.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "La empresa de genética bovina necesitaba visibilidad digital y un canal directo para consultas de ganaderos.",
+        en: "The cattle-genetics company needed digital visibility and a direct channel for rancher inquiries.",
+      },
+      build: {
+        es: "Sitio corporativo con servicios de IATF, transferencia de embriones y FIV, catálogo de toros y donadoras, y contacto por WhatsApp.",
+        en: "Corporate site covering FTAI, embryo transfer and IVF, a bulls-and-donors catalog, and WhatsApp contact.",
+      },
+      role: {
+        es: "Diseño y desarrollo del sitio corporativo y el catálogo.",
+        en: "Design and development of the corporate site and catalog.",
+      },
+    },
+  },
+  {
+    id: "laura-ossa-dj",
+    title: "Laura Ossa DJ",
+    image: "/projects/laura-ossa-dj.jpg",
+    description: {
+      es: "Sitio web y press kit digital para DJ: identidad visual, agenda, música y reservas por WhatsApp.",
+      en: "Website and digital press kit for a DJ — visual identity, dates, music, and WhatsApp booking.",
+    },
+    tags: ["EPK", "Booking", "Artist Site", "WhatsApp"],
+    link: "https://laura-ossa-dj-demo.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "La artista necesitaba un press kit digital con presencia visual fuerte y un flujo claro para reservar fechas.",
+        en: "The artist needed a digital press kit with a strong visual presence and a clear path to book dates.",
+      },
+      build: {
+        es: "Sitio y EPK interactivo con bio, agenda, calendario, música y formulario de reserva que continúa por WhatsApp.",
+        en: "Interactive site and EPK with bio, dates, calendar, music, and a booking form that continues on WhatsApp.",
+      },
+      role: {
+        es: "Diseño visual y desarrollo del sitio y press kit.",
+        en: "Visual design and development of the site and press kit.",
+      },
+    },
+  },
+  {
+    id: "dao-construcciones",
+    title: "DAO Construcciones",
+    image: "/projects/dao-construcciones.jpg",
+    description: {
+      es: "Sitio corporativo para constructora en Pereira: portafolio de obras, servicios y captación de clientes con visita técnica.",
+      en: "Corporate site for a Pereira construction firm — project portfolio, services, and client intake with technical visits.",
+    },
+    tags: ["Construction", "Portfolio", "Corporate", "Leads"],
+    link: "https://dao-construcciones-boceto.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "La constructora necesitaba mostrar su oficio y convertir visitas en solicitudes de cotización y visita técnica.",
+        en: "The construction firm needed to show its craft and turn visits into quote and site-visit requests.",
+      },
+      build: {
+        es: "Sitio corporativo con servicios, historia de la empresa, portafolio de obras y llamados a cotizar o agendar visita.",
+        en: "Corporate site with services, company story, project portfolio, and calls to request a quote or book a visit.",
+      },
+      role: {
+        es: "Diseño y desarrollo del sitio corporativo.",
+        en: "Design and development of the corporate site.",
+      },
+    },
+  },
+  {
+    id: "estudio-dental-grisales",
+    title: "Estudio Dental Grisales",
+    image: "/projects/estudio-dental-grisales.jpg",
+    description: {
+      es: "Sitio para clínica odontológica en Pereira: tratamientos, presentación del consultorio y agendamiento rápido de citas.",
+      en: "Dental clinic site in Pereira — treatments, practice presentation, and fast appointment booking.",
+    },
+    tags: ["Healthcare", "Dental", "Booking", "Local"],
+    link: "https://estudio-dental-grisales-boceto.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "El consultorio necesitaba presentar tratamientos con claridad y facilitar el agendamiento de citas.",
+        en: "The practice needed to present treatments clearly and make appointment booking easy.",
+      },
+      build: {
+        es: "Sitio de salud con listado de tratamientos, presentación de la doctora y el consultorio, y agendamiento rápido por la página o WhatsApp.",
+        en: "Healthcare site with treatment list, doctor and practice presentation, and fast booking via the page or WhatsApp.",
+      },
+      role: {
+        es: "Diseño y desarrollo del sitio de la clínica.",
+        en: "Design and development of the clinic site.",
+      },
+    },
+  },
+  {
     id: "solis-painting",
     title: "Solis Painting Services",
     image: "/projects/solis-painting.jpg",
