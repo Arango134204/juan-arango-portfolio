@@ -26,6 +26,62 @@ export type Project = {
 export const projects: Project[] = [
   // —— Recent client websites (Cluster / freelance delivery) ——
   {
+    id: "lentes-economicos",
+    title: "Lentes Económicos",
+    image: "/projects/lentes-economicos.jpg",
+    description: {
+      es: "Tienda virtual y landing para óptica en Colombia: catálogo de monturas y lentes con pedido por WhatsApp, más CRM Kommo y chatbot de atención al cliente.",
+      en: "Optical storefront and landing page for Colombia — frames and lenses catalog with WhatsApp checkout, plus Kommo CRM and a customer-service chatbot.",
+    },
+    tags: ["E-commerce", "WhatsApp", "Kommo CRM", "Chatbot"],
+    link: "https://lentes-economicos.vercel.app",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "La óptica necesitaba un catálogo claro de monturas y lentes, con un cierre de venta rápido por WhatsApp y seguimiento comercial ordenado.",
+        en: "The optical shop needed a clear frames-and-lenses catalog, a fast WhatsApp checkout, and organized commercial follow-up.",
+      },
+      build: {
+        es: "Landing y tienda orientada a conversión, con catálogo, carrito y cierre por WhatsApp. Se implementó CRM Kommo y un chatbot para atención al cliente.",
+        en: "Conversion-focused landing and storefront with catalog, cart, and WhatsApp checkout, plus Kommo CRM and a customer-service chatbot.",
+      },
+      role: {
+        es: "Diseño, desarrollo e implementación de CRM y chatbot.",
+        en: "Design, development, and CRM plus chatbot implementation.",
+      },
+    },
+  },
+  {
+    id: "frankenbridge",
+    title: "Frankenbridge",
+    image: "/projects/frankenbridge.jpg",
+    description: {
+      es: "Optimización WordPress y SEO técnico en español para Latinoamérica: 55 páginas de destinos europeos, hreflang recíproco, canonical, JSON-LD e integración con Bókun.",
+      en: "WordPress optimization and Spanish technical SEO for Latin America — 55 European destination pages, reciprocal hreflang, canonicals, JSON-LD, and Bókun.",
+    },
+    tags: ["WordPress", "Technical SEO", "hreflang", "JSON-LD"],
+    link: "https://frankenbridge.com",
+    category: "websites",
+    featured: true,
+    status: { es: "Cliente · En producción", en: "Client · Live" },
+    caseStudy: {
+      challenge: {
+        es: "El sitio WordPress necesitaba mejor rendimiento y una base técnica sólida para posicionar tours en español en Latinoamérica.",
+        en: "The WordPress site needed stronger performance and a solid technical base to rank Spanish-language tours across Latin America.",
+      },
+      build: {
+        es: "Corrección técnica y de rendimiento en WordPress, 55 páginas de destinos europeos, arquitectura hreflang recíproca, etiquetas canonical, datos estructurados JSON-LD e integración con Bókun.",
+        en: "WordPress technical and performance fixes, 55 European destination pages, reciprocal hreflang, canonical tags, JSON-LD structured data, and Bókun booking.",
+      },
+      role: {
+        es: "Optimización WordPress y SEO técnico internacional.",
+        en: "WordPress optimization and international technical SEO.",
+      },
+    },
+  },
+  {
     id: "solis-painting",
     title: "Solis Painting Services",
     image: "/projects/solis-painting.jpg",
